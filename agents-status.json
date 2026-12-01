@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:51:52Z",
+  "updatedAt": "2026-12-01T12:56:07Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -16,8 +16,8 @@
       "name": "Eve \u00b7 Personal assistant",
       "title": "Personal assistant",
       "status": "working",
-      "task": "Agents Office task",
-      "task_title": "Agents Office task",
+      "task": "Shopping research",
+      "task_title": "Shopping research",
       "color": "#8a6fd1"
     },
     {
