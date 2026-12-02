@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:49:28Z",
+  "updatedAt": "2026-12-02T14:49:43Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -16,8 +16,8 @@
       "name": "Eve \u00b7 Personal assistant",
       "title": "Personal assistant",
       "status": "working",
-      "task": "Drafting a reply",
-      "task_title": "Drafting a reply",
+      "task": "Assistant task",
+      "task_title": "Assistant task",
       "color": "#8a6fd1"
     },
     {
@@ -70,8 +70,8 @@
       "name": "Da Vinci",
       "title": "Photo & Video Studio",
       "status": "working",
-      "task": "Video render",
-      "task_title": "Video render",
+      "task": "Creative task",
+      "task_title": "Creative task",
       "color": "#e0559b"
     }
   ]
