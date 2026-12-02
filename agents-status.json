@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:21:18Z",
+  "updatedAt": "2026-12-02T15:21:34Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -7,8 +7,8 @@
     "busyOnlyAwaitingApproval": false,
     "activeAgentId": "2335cf8d-309f-4f2d-b512-3715a9bbff07",
     "activeAgentName": "Da Vinci",
-    "lastBusyAt": "2026-12-01T15:12:58.936000Z",
-    "liveFeed": "ok"
+    "lastBusyAt": "2026-12-02T15:21:28.468000Z",
+    "liveFeed": "starting"
   },
   "agents": [
     {
@@ -16,8 +16,8 @@
       "name": "Eve \u00b7 Personal assistant",
       "title": "Personal assistant",
       "status": "working",
-      "task": "Assistant task",
-      "task_title": "Assistant task",
+      "task": "Drafting a reply",
+      "task_title": "Drafting a reply",
       "color": "#8a6fd1"
     },
     {
@@ -70,8 +70,8 @@
       "name": "Da Vinci",
       "title": "Photo & Video Studio",
       "status": "working",
-      "task": "Creative task",
-      "task_title": "Creative task",
+      "task": "Video render",
+      "task_title": "Video render",
       "color": "#e0559b"
     }
   ]
