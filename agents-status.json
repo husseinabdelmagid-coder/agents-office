@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:40:56Z",
+  "updatedAt": "2026-12-02T11:28:52Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
