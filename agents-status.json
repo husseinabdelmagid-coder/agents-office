@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:12:45Z",
+  "updatedAt": "2026-12-06T15:02:05Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -58,7 +58,7 @@
     },
     {
       "id": "a04bdbb3-b652-4846-ad72-f8f0149c0689",
-      "name": "Dr. Strange",
+      "name": "Dr. Strange . Medical Advisor",
       "title": "Medical advisor",
       "status": "idle",
       "task": "Standing by",
@@ -67,7 +67,7 @@
     },
     {
       "id": "2335cf8d-309f-4f2d-b512-3715a9bbff07",
-      "name": "Da Vinci",
+      "name": "Da Vinci . Artist",
       "title": "Photo & Video Studio",
       "status": "idle",
       "task": "Standing by",
