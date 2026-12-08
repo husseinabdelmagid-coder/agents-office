@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:30:42Z",
+  "updatedAt": "2026-12-08T14:32:22Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -70,8 +70,8 @@
       "name": "Da Vinci . Artist",
       "title": "Photo & Video Studio",
       "status": "working",
-      "task": "Creative task",
-      "task_title": "Creative task",
+      "task": "Video render",
+      "task_title": "Video render",
       "color": "#e0559b"
     }
   ]
