@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:01:54Z",
+  "updatedAt": "2026-12-10T17:02:09Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -7,8 +7,8 @@
     "busyOnlyAwaitingApproval": false,
     "activeAgentId": "3a48a61f-5e48-4510-80f4-83a668552dec",
     "activeAgentName": "El Profesor \u00b7 Deep researcher",
-    "lastBusyAt": "2026-12-09T16:49:09.339000Z",
-    "liveFeed": "ok"
+    "lastBusyAt": "2026-12-10T17:01:58.545000Z",
+    "liveFeed": "starting"
   },
   "agents": [
     {
