@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:06:01Z",
+  "updatedAt": "2026-12-17T16:06:11Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -34,8 +34,8 @@
       "name": "El Profesor \u00b7 Deep researcher",
       "title": "Deep researcher",
       "status": "working",
-      "task": "Running commands",
-      "task_title": "Running commands",
+      "task": "Deep research",
+      "task_title": "Deep research",
       "color": "#c9473f"
     },
     {
