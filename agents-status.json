@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17T16:06:51Z",
+  "updatedAt": "2026-12-17T16:07:31Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
     "isBusy": true,
     "busyOnlyAwaitingApproval": false,
-    "activeAgentId": "e0d3f0e6-e6a5-4b4d-a002-87befa812360",
-    "activeAgentName": "Eve \u00b7 Personal assistant",
+    "activeAgentId": "3a48a61f-5e48-4510-80f4-83a668552dec",
+    "activeAgentName": "El Profesor \u00b7 Deep researcher",
     "lastBusyAt": "2026-12-16T17:36:00.885000Z",
     "liveFeed": "ok"
   },
@@ -34,8 +34,8 @@
       "name": "El Profesor \u00b7 Deep researcher",
       "title": "Deep researcher",
       "status": "working",
-      "task": "Deep research",
-      "task_title": "Deep research",
+      "task": "Research report",
+      "task_title": "Research report",
       "color": "#c9473f"
     },
     {
