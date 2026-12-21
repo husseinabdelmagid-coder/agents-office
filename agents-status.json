@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T07:26:18Z",
+  "updatedAt": "2026-12-21T07:32:44Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
-    "isBusy": true,
+    "isBusy": false,
     "busyOnlyAwaitingApproval": false,
     "activeAgentId": "e0d3f0e6-e6a5-4b4d-a002-87befa812360",
     "activeAgentName": "Eve \u00b7 Personal assistant",
