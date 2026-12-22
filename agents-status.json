@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:30:02Z",
+  "updatedAt": "2026-12-22T17:30:12Z",
   "source": "grok-gateway-sse+health+voice-calls+sim",
   "box": {
     "reachable": true,
@@ -7,8 +7,8 @@
     "busyOnlyAwaitingApproval": false,
     "activeAgentId": "e86192fb-f95f-40d2-ad1a-21023a9adac2",
     "activeAgentName": "Neo \u00b7 Coding Wizard",
-    "lastBusyAt": "2026-12-22T05:01:26.451000Z",
-    "liveFeed": "ok"
+    "lastBusyAt": "2026-12-22T17:30:05.616000Z",
+    "liveFeed": "starting"
   },
   "agents": [
     {
